@@ -141,7 +141,7 @@ class Conversation
 end
 
 puts "Checking inbox..."
-gmail = Gmail.connect(:xoauth2, "krschacht@gmail.com", GmailAuthorize.new.token)
+gmail = Gmail.connect(:xoauth2, "xxxxx@gmail.com", GmailAuthorize.new.token)
 puts gmail.mailbox('[Gmail]/All Mail').emails(gm: 'in:inbox').count
 conversations = Conversations.new(gmail.mailbox('[Gmail]/All Mail').emails(gm: 'in:inbox'))
 ```
