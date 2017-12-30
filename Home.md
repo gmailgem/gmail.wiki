@@ -1,4 +1,4 @@
-Here is an example of working code which may help someone else.
+Here is an example of working code. I spent way too many hours just trying to get a list of conversations from Gmail that I could manipulate so hopefully this helps someone else.
 
 System:
 
