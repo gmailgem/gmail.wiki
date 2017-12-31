@@ -7,7 +7,7 @@ System:
 
 Notables:
 
-* The oauth2 code is adapted from Google's example for the Google API, the SCOPE needed to be changed to authenticate for IMAP. Every 60 minutes you have to re-authenticate, I could not figure out how to fix that
+* The oauth2 code is adapted from Google's example for the Google API. Follow their guide first to get your app created and a local YML key. Once their code works you'll see the code below is almost identical, notably the SCOPE needed to be changed to authenticate for IMAP. Oh, and every 60 minutes you have to re-authenticate with IMAP, I could not figure out how to fix that. 
 * I didn't want email messages I wanted conversations so I wrote a couple classes that fake conversations
 * The reason I use `gmail.mailbox(...)` rather than `gmail.inbox.` is because it's required in order for `.archive!` to work. If you're in the inbox view you can't remove a message from the inbox view.
 
